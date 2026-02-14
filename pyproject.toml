@@ -1,0 +1,11 @@
+[project]
+name = "ascii2ebcdic"
+version = "0.1.0"
+description = "ASCII to EBCDIC converter using COBOL copybooks with OCCURS, REDEFINES, and sign handling"
+authors = [{ name = "Santosh" }]
+requires-python = ">=3.10"
+dependencies = ["ebcdic", "pytest"]
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
